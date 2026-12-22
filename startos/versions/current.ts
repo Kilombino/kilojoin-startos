@@ -1,12 +1,12 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.10.4:0',
+  version: '0.10.4:1',
   releaseNotes: {
     en_US:
-      'Kilojoin 0.10.3: a coin you just sent leaves the balance and the coin list right away (shown as being sent until its transaction confirms) instead of staying there until the next block. Includes the action "Delete wallet" of 0.10.3:0 (with Kilojoin stopped) to create or import another wallet without reinstalling.',
+      'Replaced by Kilowallet, which includes Kilojoin with multirelay; this app gets no more updates. Kilojoin itself is unchanged (0.10.3) and keeps working: multirelay wallets always announce their pools on relay.kilombino.com too, so you still meet them there. To move: install Kilowallet from this store and import the same words.',
     es_ES:
-      'Kilojoin 0.10.3: una moneda que acabas de enviar sale del saldo y de la lista al momento (se muestra como enviándose hasta que su transacción confirma) en vez de quedarse hasta el siguiente bloque. Incluye la acción "Borrar monedero" de la 0.10.3:0 (con Kilojoin parado) para crear o importar otro monedero sin reinstalar.',
+      'Sustituido por Kilowallet, que incluye Kilojoin multirrelay; esta app ya no recibe novedades. Kilojoin no cambia (0.10.3) y sigue funcionando: las wallets multirrelay siempre anuncian sus pools también en relay.kilombino.com, así que te sigues encontrando con ellas. Para pasarte: instala Kilowallet desde esta tienda e importa las mismas palabras.',
   },
   migrations: {
     up: async ({ effects }) => {},
